@@ -1,0 +1,73 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="mainClinic.master.cs" Inherits="clinic1.mainClinic" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <style>
+        .main{
+            height:1800px;
+            width:1400px;
+            border:groove;
+            
+
+        }
+        .heder{
+            height:50px;
+            width:1400px;
+            background-color:red;
+            
+        }
+        .link{
+            height:20px;
+            width:1400px;
+            text-align:center;
+        }
+         .footer{
+             height:-50px;
+             width:1400px;
+             background-color:yellow;
+         }
+    </style>
+</head>
+<body>
+
+    <div class="main">
+
+        <div class="header">
+            <img src="Screenshot%20(667).jpg"  height:"50px" width:"1400px" />
+
+
+        </div>
+        <div class="link">
+            <a href="" class="btn btn-outline-primary">Home</a> | 
+            <a href="" class="btn btn-outline-primary">Aboout us</a> | 
+            <a href="PatientAppointment.aspx" class="btn btn-outline-primary">Appointmrnt Here</a> | 
+            <a href="" class="btn btn-outline-primary">Contact us</a> 
+            <a href="register_doctor.aspx" class="btn btn-outline-primary">Doctor Registration</a>
+
+            <a href="doctor_login.aspx" class="btn btn-outline-primary">Doctor Login</a>
+
+        </div>
+   
+   
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+
+        <div class="footer">
+
+
+        </div>
+
+ </div>
+    
+</body>
+</html>
